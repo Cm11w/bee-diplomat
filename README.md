@@ -1,8 +1,6 @@
 # BEE DIPLOMAT
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/Cm11w/bee-diplomat/blob/main/LICENSE)
-[![Node.js](https://img.shields.io/badge/Node.js-%3E%3D22-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
-[![make.fun bounty](https://img.shields.io/badge/make.fun-Pitch%20a%20Game%20in%20One%20Line-ff69b4)](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57)
+[![make.fun bounty](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57.svg)](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57) [![rank](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57/Cm11w/bee-diplomat/rank.svg)](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57) [![reward](https://make.fun/badge/u-shino-pitch-a-game-in-one-line-a0014c57/Cm11w/bee-diplomat/reward.svg)](https://make.fun/bounty/u-shino-pitch-a-game-in-one-line-a0014c57)
 
 Entry for the make.fun bounty **"Pitch a Game in One Line"**
 (`u-shino-pitch-a-game-in-one-line-a0014c57`): one line of at most 140 characters
